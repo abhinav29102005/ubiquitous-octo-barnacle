@@ -1,6 +1,6 @@
 # UniCore: The Unified Campus Infrastructure
 
-**UCS503 Software Engineering Project** — Department of Computer Science & Engineering, Thapar Institute of Engineering & Technology (TIET), Patiala.
+**Software Engineering Project** — Department of Computer Science & Engineering, Thapar Institute of Engineering & Technology (TIET), Patiala.
 
 ## Live Links
 - **Deployed Application:** https://unicore.abhinavkumarsingh.tech/

@@ -1,6 +1,6 @@
 # UniCore diagrams
 
-## Eight UML diagrams for UCS503
+## UML & Architecture Diagrams
 
 The end-semester course contents list these eight types. Each current-system diagram has its own folder and PDF.
 

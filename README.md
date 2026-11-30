@@ -5,7 +5,7 @@
 [![Java 17](https://img.shields.io/badge/Backend-Java%2017%20%7C%20Spring%20Boot-b91c1c?style=flat-square)](code/backend)
 [![React 18](https://img.shields.io/badge/Frontend-React%2018%20%7C%20Vite%20%7C%20Tailwind-2563eb?style=flat-square)](code/frontend)
 
-**UCS503 Software Engineering Project** · Department of Computer Science & Engineering  
+**Software Engineering Project** · Department of Computer Science & Engineering  
 **Thapar Institute of Engineering & Technology (Deemed to be University), Patiala**
 
 UniCore replaces fragmented campus portals with a unified, role-segregated Campus Operating Platform. Built on a **Java 17 Spring Boot** REST backend, **Spring Security** RBAC/CSRF protection, **BCNF-normalized** relational persistence, and a **React + Vite + Tailwind CSS** SPA frontend, it synchronizes operations across **Student**, **Faculty**, **Staff**, and **Admin** workspaces in real time.
