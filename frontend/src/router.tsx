@@ -32,7 +32,13 @@ const RootRedirect = () => {
   }
 };
 
-const basename = typeof window !== 'undefined' && window.location.pathname.startsWith('/unicore') ? '/unicore' : undefined;
+const basename = typeof window !== 'undefined'
+  ? (window.location.pathname.startsWith('/ubiquitous-octo-barnacle')
+      ? '/ubiquitous-octo-barnacle'
+      : window.location.pathname.startsWith('/unicore')
+        ? '/unicore'
+        : undefined)
+  : undefined;
 
 export const router = createBrowserRouter([
   {
