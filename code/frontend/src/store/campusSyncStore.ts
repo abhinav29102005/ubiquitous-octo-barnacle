@@ -107,7 +107,7 @@ export const useCampusSyncStore = create<CampusSyncState>()(
         }
       ],
       attendanceRecords: [
-        { courseCode: 'CSED302', courseName: 'Software Engineering', attended: 34, total: 36, lastMarkedBy: 'Dr. S. Sharma', lastMarkedAt: 'Today' },
+        { courseCode: 'UCS503', courseName: 'Software Engineering', attended: 34, total: 36, lastMarkedBy: 'Dr. S. Sharma', lastMarkedAt: 'Today' },
         { courseCode: 'UCS411', courseName: 'Database Management Systems', attended: 29, total: 32, lastMarkedBy: 'Dr. P. Kaur', lastMarkedAt: 'Yesterday' },
         { courseCode: 'UCS303', courseName: 'Operating Systems', attended: 26, total: 35, lastMarkedBy: 'Prof. R. Mehta', lastMarkedAt: '2d ago' }
       ],
@@ -132,7 +132,7 @@ export const useCampusSyncStore = create<CampusSyncState>()(
           targetRole: 'Student',
           domain: 'Academics',
           action: 'ATTENDANCE_COMMITTED',
-          details: 'Logged lecture attendance for Software Engineering'
+          details: 'Logged lecture attendance for UCS503 Software Engineering'
         },
         {
           id: 'EVT-1003',

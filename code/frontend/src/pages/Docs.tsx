@@ -211,7 +211,7 @@ const DOCUMENTS_DATA = {
 const RAW_MARKDOWN_CONTENT = {
   deliverables: `# UNICORE — 10-POINT DELIVERABLES CHECKLIST
 
-All project deliverables verified for Thapar Institute of Engineering & Technology:
+All project deliverables verified for Thapar Institute of Engineering & Technology (UCS503):
 
 1. **Project source code**: \`code/backend\` (Java Spring Boot) & \`code/frontend\` (React + Vite)
 2. **Prototype report (.tex & .pdf) & presentation (.pdf)**: \`UniCore_Prototype_Report.pdf\`, \`UniCore_Prototype_Presentation.pdf\`
@@ -844,7 +844,7 @@ export default function Docs() {
                         Project Deliverables & Verification Checklist
                       </h1>
                       <p className="text-sm lg:text-base text-[var(--text-muted)] max-w-3xl leading-relaxed">
-                        Complete academic and engineering submission registry for <strong>Software Engineering Project</strong> — Department of Computer Science & Engineering, Thapar Institute of Engineering & Technology (TIET), Patiala.
+                        Complete academic and engineering submission registry for <strong>UCS503 Software Engineering Project</strong> — Department of Computer Science & Engineering, Thapar Institute of Engineering & Technology (TIET), Patiala.
                       </p>
                     </div>
                   </div>

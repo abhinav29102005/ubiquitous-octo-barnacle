@@ -45,7 +45,7 @@ export default function Landing() {
         { label: 'Pending Grades', value: '0 Submissions', status: 'All Verified' }
       ],
       sampleFeed: [
-        { title: 'Software Engineering', desc: 'Lecture attendance synced to student portals', time: '25m ago' },
+        { title: 'Software Engineering (UCS503)', desc: 'Lecture attendance synced to student portals', time: '25m ago' },
         { title: 'Department Meeting', desc: 'Curriculum revision review with Dean of Academics', time: '4h ago' },
         { title: 'Attendance Audit', desc: 'Flagged 3 students below 75% threshold warning', time: 'Yesterday' }
       ]

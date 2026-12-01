@@ -22,7 +22,7 @@ public class FacultyOperationsController {
     @PostMapping("/{id}/attendance")
     @Transactional
     public Map<String, Object> submitAttendance(@PathVariable String id, @RequestBody Map<String, Object> body, Authentication auth) {
-        String courseCode = Optional.ofNullable((String) body.get("courseCode")).orElse("CSED302");
+        String courseCode = Optional.ofNullable((String) body.get("courseCode")).orElse("UCS503");
         String date = Optional.ofNullable((String) body.get("date")).orElse(Instant.now().toString().substring(0, 10));
         String actor = auth != null ? auth.getName() : id;
 
@@ -43,7 +43,7 @@ public class FacultyOperationsController {
     @PostMapping("/{id}/grades")
     @Transactional
     public Map<String, Object> submitGrades(@PathVariable String id, @RequestBody Map<String, Object> body, Authentication auth) {
-        String courseCode = Optional.ofNullable((String) body.get("courseCode")).orElse("CSED302");
+        String courseCode = Optional.ofNullable((String) body.get("courseCode")).orElse("UCS503");
         String actor = auth != null ? auth.getName() : id;
 
         AuditEvent ev = new AuditEvent();
